@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - EventHub Community</title>
+    <meta name="description" content="Browse and discover local community events. Find events by category, date, and location.">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-calendar-alt me-2"></i>EventHub Community
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Events Header -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 mb-3">Discover Local Events</h1>
+                    <p class="lead">Find amazing community events happening in your area. From art workshops to neighborhood gatherings, there's something for everyone.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="contact.html" class="btn btn-event btn-lg">
+                        <i class="fas fa-plus me-2"></i>Submit Your Event
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters and Search -->
+    <section class="py-4 bg-white border-bottom">
+        <div class="container">
+            <div class="row g-3 align-items-center">
+                <div class="col-md-4">
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="fas fa-search"></i></span>
+                        <input type="text" class="form-control" placeholder="Search events..." id="searchInput">
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <select class="form-select" id="categoryFilter">
+                        <option value="">All Categories</option>
+                        <option value="community">Community</option>
+                        <option value="arts">Arts & Culture</option>
+                        <option value="sports">Sports</option>
+                        <option value="education">Education</option>
+                        <option value="food">Food & Drink</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <select class="form-select" id="dateFilter">
+                        <option value="">All Dates</option>
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <button class="btn btn-outline-secondary w-100" type="button" id="clearFilters">
+                        <i class="fas fa-times me-1"></i>Clear
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Grid -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row" id="eventsGrid">
+                <!-- Events will be populated here -->
+                <div class="col-lg-4 col-md-6 mb-4 event-item" data-category="community" data-date="2024-06-15">
+                    <div class="card event-card h-100">
+                        <img src="https://source.unsplash.com/random/400x250/?garden,community,plants" class="card-img-top" alt="Community Garden Event">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                        <img src="https://picsum.photos/400/250?random=11" class="card-img-top" alt="Community Garden Event">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title">Community Garden Day</h5>
+                                <span class="badge badge-featured">Featured</span>
+                            </div>
+                            <p class="card-text mb-1"><i class="fas fa-calendar me-2"></i>June 15, 2024 - 10:00 AM</p>
+                            <p class="card-text mb-1"><i class="fas fa-map-marker-alt me-2"></i>Central Park</p>
+                            <p class="card-text mb-1"><i class="fas fa-users me-2"></i>Free Event</p>
+                            <p class="card-text flex-grow-1">Join us for a day of planting, weeding, and community building in our local garden. All skill levels welcome!</p>
+                            <div class="mt-auto">
+                                <button class="btn btn-event me-2" data-bs-toggle="modal" data-bs-target="#eventModal1">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-outline-primary">
+                                    <i class="fas fa-heart me-1"></i>Save
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 event-item" data-category="arts" data-date="2024-06-22">
+                    <div class="card event-card h-100">
+                        <img src="https://picsum.photos/400/250?random=12" class="card-img-top" alt="Art Workshop">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Local Artists Workshop</h5>
+                            <p class="card-text mb-1"><i class="fas fa-calendar me-2"></i>June 22, 2024 - 2:00 PM</p>
+                            <p class="card-text mb-1"><i class="fas fa-map-marker-alt me-2"></i>Community Center</p>
+                            <p class="card-text mb-1"><i class="fas fa-dollar-sign me-2"></i>$25</p>
+                            <p class="card-text flex-grow-1">Learn new techniques from local artists and showcase your creative side. Materials provided.</p>
+                            <div class="mt-auto">
+                                <button class="btn btn-event me-2" data-bs-toggle="modal" data-bs-target="#eventModal2">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-outline-primary">
+                                    <i class="fas fa-heart me-1"></i>Save
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 event-item" data-category="food" data-date="2024-06-29">
+                    <div class="card event-card h-100">
+                        <img src="https://picsum.photos/400/250?random=13" class="card-img-top" alt="Neighborhood BBQ">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Neighborhood BBQ</h5>
+                            <p class="card-text mb-1"><i class="fas fa-calendar me-2"></i>June 29, 2024 - 5:00 PM</p>
+                            <p class="card-text mb-1"><i class="fas fa-map-marker-alt me-2"></i>Riverside Park</p>
+                            <p class="card-text mb-1"><i class="fas fa-users me-2"></i>Free Event</p>
+                            <p class="card-text flex-grow-1">Bring your family and friends for food, games, and great company! BYO grill items.</p>
+                            <div class="mt-auto">
+                                <button class="btn btn-event me-2" data-bs-toggle="modal" data-bs-target="#eventModal3">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-outline-primary">
+                                    <i class="fas fa-heart me-1"></i>Save
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 event-item" data-category="sports" data-date="2024-07-06">
+                    <div class="card event-card h-100">
+                        <img src="https://picsum.photos/400/250?random=14" class="card-img-top" alt="Yoga in the Park">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Yoga in the Park</h5>
+                            <p class="card-text mb-1"><i class="fas fa-calendar me-2"></i>July 6, 2024 - 8:00 AM</p>
+                            <p class="card-text mb-1"><i class="fas fa-map-marker-alt me-2"></i>Maple Grove Park</p>
+                            <p class="card-text mb-1"><i class="fas fa-dollar-sign me-2"></i>$15</p>
+                            <p class="card-text flex-grow-1">Start your weekend with peaceful yoga surrounded by nature. All levels welcome.</p>
+                            <div class="mt-auto">
+                                <button class="btn btn-event me-2" data-bs-toggle="modal" data-bs-target="#eventModal4">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-outline-primary">
+                                    <i class="fas fa-heart me-1"></i>Save
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 event-item" data-category="education" data-date="2024-07-13">
+                    <div class="card event-card h-100">
+                        <img src="https://picsum.photos/400/250?random=15" class="card-img-top" alt="Coding Workshop">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Intro to Web Development</h5>
+                            <p class="card-text mb-1"><i class="fas fa-calendar me-2"></i>July 13, 2024 - 10:00 AM</p>
+                            <p class="card-text mb-1"><i class="fas fa-map-marker-alt me-2"></i>Tech Hub</p>
+                            <p class="card-text mb-1"><i class="fas fa-dollar-sign me-2"></i>$20</p>
+                            <p class="card-text flex-grow-1">Learn the basics of HTML, CSS, and JavaScript in this hands-on workshop.</p>
+                            <div class="mt-auto">
+                                <button class="btn btn-event me-2" data-bs-toggle="modal" data-bs-target="#eventModal5">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-outline-primary">
+                                    <i class="fas fa-heart me-1"></i>Save
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 event-item" data-category="community" data-date="2024-07-20">
+                    <div class="card event-card h-100">
+                        <img src="https://picsum.photos/400/250?random=16" class="card-img-top" alt="Book Club">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Monthly Book Club</h5>
+                            <p class="card-text mb-1"><i class="fas fa-calendar me-2"></i>July 20, 2024 - 7:00 PM</p>
+                            <p class="card-text mb-1"><i class="fas fa-map-marker-alt me-2"></i>Local Library</p>
+                            <p class="card-text mb-1"><i class="fas fa-users me-2"></i>Free Event</p>
+                            <p class="card-text flex-grow-1">Discuss this month's selection: "The Midnight Library" by Matt Haig. New members welcome!</p>
+                            <div class="mt-auto">
+                                <button class="btn btn-event me-2" data-bs-toggle="modal" data-bs-target="#eventModal6">
+                                    <i class="fas fa-info-circle me-1"></i>Details
+                                </button>
+                                <button class="btn btn-outline-primary">
+                                    <i class="fas fa-heart me-1"></i>Save
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 event-item" data-category="community" data-date="2024-06-15">
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-primary btn-lg" id="loadMoreBtn">
+                    <i class="fas fa-plus me-2"></i>Load More Events
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Detail Modals -->
+    <div class="modal fade" id="eventModal1" tabindex="-1" aria-labelledby="eventModal1Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="eventModal1Label">Community Garden Day</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://picsum.photos/800/400?random=20" class="img-fluid mb-3" alt="Community Garden Event">
+                    <div class="row">
+                        <div class="col-md-8">
+                            <h6>Event Details</h6>
+                            <p><strong>Date:</strong> June 15, 2024</p>
+                            <p><strong>Time:</strong> 10:00 AM - 2:00 PM</p>
+                            <p><strong>Location:</strong> Central Park Community Garden</p>
+                            <p><strong>Cost:</strong> Free</p>
+                            <p><strong>Category:</strong> Community</p>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="alert alert-success">
+                                <i class="fas fa-users me-2"></i>
+                                <strong>25 people</strong> attending
+                            </div>
+                        </div>
+                    </div>
+                    <hr>
+                    <h6>Description</h6>
+                    <p>Join us for a day of planting, weeding, and community building in our local garden. All skill levels welcome! We'll provide tools, gloves, and refreshments. This is a great opportunity to meet your neighbors and contribute to our beautiful community space.</p>
+                    <h6>What to Bring</h6>
+                    <ul>
+                        <li>Comfortable clothes and closed-toe shoes</li>
+                        <li>Sunscreen and hat</li>
+                        <li>Water bottle</li>
+                        <li>Positive attitude!</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-primary">
+                        <i class="fas fa-heart me-1"></i>Save Event
+                    </button>
+                    <button type="button" class="btn btn-event">
+                        <i class="fas fa-check me-1"></i>I'm Attending
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">EventHub Community</h5>
+                    <p>Building stronger communities through shared experiences and local events. Connect, discover, and engage with your neighbors.</p>
+                    <div class="mt-3">
+                        <a href="#" class="social-link" data-bs-toggle="tooltip" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" data-bs-toggle="tooltip" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" data-bs-toggle="tooltip" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" data-bs-toggle="tooltip" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6 class="mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="events.html" class="text-light text-decoration-none">Events</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6 class="mb-3">Event Types</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Community</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Arts & Culture</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Sports</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Education</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h6 class="mb-3">Stay Connected</h6>
+                    <p>Subscribe to our newsletter for the latest community events and updates.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Enter your email" aria-label="Email for newsletter">
+                        <button class="btn btn-event" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 EventHub Community. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

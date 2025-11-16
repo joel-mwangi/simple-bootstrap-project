@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub Community - Connect Through Local Events</title>
+    <meta name="description" content="Discover and organize local community events. Connect with your neighbors and build stronger communities through shared experiences.">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-calendar-alt me-2"></i>EventHub Community
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active text-center">
+                        <h1>Connect Through Local Events</h1>
+                        <p>Discover amazing community events and build stronger neighborhoods together</p>
+                        <a href="events.html" class="btn btn-event">Browse Events</a>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <h1>Organize Your Own Events</h1>
+                        <p>Share your passion and bring people together for meaningful experiences</p>
+                        <a href="contact.html" class="btn btn-event">Submit Event</a>
+                    </div>
+                    <div class="carousel-item text-center">
+                        <h1>Join Your Community</h1>
+                        <p>Be part of something bigger - connect, engage, and make lasting memories</p>
+                        <a href="about.html" class="btn btn-event">Learn More</a>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose EventHub -->
+    <section id="features" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Why Choose EventHub Community?</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card event-card text-center">
+                        <i class="fas fa-users feature-icon"></i>
+                        <h5>Community Focused</h5>
+                        <p>Connect with like-minded people in your neighborhood.</p>
+                        <a href="about.html" class="btn btn-event">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card event-card text-center">
+                        <i class="fas fa-calendar-check feature-icon"></i>
+                        <h5>Easy Event Management</h5>
+                        <p>Submit events easily and reach your whole community.</p>
+                        <a href="contact.html" class="btn btn-event">Submit Event</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card event-card text-center">
+                        <i class="fas fa-search feature-icon"></i>
+                        <h5>Discover Local Events</h5>
+                        <p>Find events by category, date, and location.</p>
+                        <a href="events.html" class="btn btn-event">Browse Events</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Events -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <h2 class="section-title">Featured Events</h2>
+            <div class="row">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 mb-4">
+                    <div class="card event-card">
+                        <img src="https://source.unsplash.com/random/400x250/?garden,community" class="card-img-top" alt="Community Garden Event">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <h5>Community Garden Day</h5>
+                                <span class="badge badge-featured">Featured</span>
+                            </div>
+                            <p><i class="fas fa-calendar me-2"></i>June 15, 2024</p>
+                            <p><i class="fas fa-map-marker-alt me-2"></i>Central Park</p>
+                            <p>Join us for a day of planting and community building.</p>
+                            <a href="events.html" class="btn btn-event">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 mb-4">
+                    <div class="card event-card">
+                        <img src="https://source.unsplash.com/random/400x250/?art,workshop,painting" class="card-img-top" alt="Art Workshop">
+                        <div class="card-body">
+                            <h5>Local Artists Workshop</h5>
+                            <p><i class="fas fa-calendar me-2"></i>June 22, 2024</p>
+                            <p><i class="fas fa-map-marker-alt me-2"></i>Community Center</p>
+                            <p>Learn creative techniques from local artists.</p>
+                            <a href="events.html" class="btn btn-event">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 mb-4">
+                    <div class="card event-card">
+                        <img src="https://source.unsplash.com/random/400x250/?bbq,grill,food" class="card-img-top" alt="Neighborhood BBQ">
+                        <div class="card-body">
+                            <h5>Neighborhood BBQ</h5>
+                            <p><i class="fas fa-calendar me-2"></i>June 29, 2024</p>
+                            <p><i class="fas fa-map-marker-alt me-2"></i>Riverside Park</p>
+                            <p>Bring your family for food, games, and fun!</p>
+                            <a href="events.html" class="btn btn-event">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="events.html" class="btn btn-event btn-lg">View All Events</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">What Our Community Says</h2>
+            <div class="row">
+
+                <div class="col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <p>"EventHub helped me discover amazing local events. It brought our neighborhood closer."</p>
+                        <strong>Sarah Johnson</strong><br>
+                        <small>Local Resident</small>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <p>"Organizing my art workshop was so easy. I reached more people than ever!"</p>
+                        <strong>Mike Chen</strong><br>
+                        <small>Community Artist</small>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form class="contact-form">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control mb-3">
+
+                        <label class="form-label">Email</label>
+                        <div class="input-group mb-3">
+                            <span class="input-group-text">@</span>
+                            <input type="email" class="form-control">
+                        </div>
+
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control mb-3" rows="4"></textarea>
+
+                        <button class="btn btn-event">Send Message</button>
+                        <button class="btn btn-outline-primary ms-2" data-bs-toggle="modal" type="button" data-bs-target="#infoModal">More Info</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="infoModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5>Additional Information</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This is a demo of Bootstrap's modal component.</p>
+
+                    <div class="alert alert-info">
+                        <strong>Note:</strong> Example alert inside modal.
+                    </div>
+
+                    <div class="progress mb-3">
+                        <div class="progress-bar" style="width:75%">75%</div>
+                    </div>
+
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button class="btn btn-primary">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <hr class="my-4">
+            <p class="text-center">&copy; 2024 EventHub Community. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

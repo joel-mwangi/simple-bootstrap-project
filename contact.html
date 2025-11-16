@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - EventHub Community</title>
+    <meta name="description" content="Get in touch with EventHub Community. Submit your events, ask questions, or connect with our team.">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-calendar-alt me-2"></i>EventHub Community
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 mb-4">Get in Touch</h1>
+                    <p class="lead">Have an event to share? Questions about our platform? Want to partner with us? We'd love to hear from you!</p>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://source.unsplash.com/random/600x400/?contact,communication,team" class="img-fluid rounded" alt="Contact Us">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form and Info -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mb-5">
+                    <div class="card event-card">
+                        <div class="card-body p-4">
+                            <h2 class="card-title mb-4">Submit Your Event</h2>
+                            <form id="eventForm">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="eventName" class="form-label">Event Name *</label>
+                                        <input type="text" class="form-control" id="eventName" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="organizerName" class="form-label">Your Name *</label>
+                                        <input type="text" class="form-control" id="organizerName" required>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="email" class="form-label">Email *</label>
+                                        <input type="email" class="form-control" id="email" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="phone" class="form-label">Phone</label>
+                                        <input type="tel" class="form-control" id="phone">
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="eventDate" class="form-label">Event Date *</label>
+                                        <input type="date" class="form-control" id="eventDate" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="eventTime" class="form-label">Event Time *</label>
+                                        <input type="time" class="form-control" id="eventTime" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="location" class="form-label">Location *</label>
+                                    <input type="text" class="form-control" id="location" placeholder="Venue name and address" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="category" class="form-label">Category *</label>
+                                    <select class="form-select" id="category" required>
+                                        <option value="">Select a category</option>
+                                        <option value="community">Community</option>
+                                        <option value="arts">Arts & Culture</option>
+                                        <option value="sports">Sports & Fitness</option>
+                                        <option value="education">Education</option>
+                                        <option value="food">Food & Drink</option>
+                                        <option value="music">Music</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="description" class="form-label">Event Description *</label>
+                                    <textarea class="form-control" id="description" rows="4" placeholder="Tell us about your event..." required></textarea>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="expectedAttendees" class="form-label">Expected Attendees</label>
+                                        <input type="number" class="form-control" id="expectedAttendees" placeholder="Approximate number">
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="cost" class="form-label">Cost</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text">$</span>
+                                            <input type="number" class="form-control" id="cost" placeholder="0 for free">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="eventImage" class="form-label">Event Image</label>
+                                    <input type="file" class="form-control" id="eventImage" accept="image/*">
+                                    <div class="form-text">Upload a high-quality image for your event (optional)</div>
+                                </div>
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input" id="termsCheck" required>
+                                    <label class="form-check-label" for="termsCheck">
+                                        I agree to the <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">Terms of Service</a> and understand that EventHub Community reserves the right to review and approve events.
+                                    </label>
+                                </div>
+                                <button type="submit" class="btn btn-event btn-lg">
+                                    <i class="fas fa-paper-plane me-2"></i>Submit Event
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="info-card mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas fa-envelope me-2"></i>Contact Information
+                            </h5>
+                            <div class="mb-3">
+                                <strong>Email:</strong><br>
+                                <a href="mailto:events@eventhubcommunity.com">events@eventhubcommunity.com</a>
+                            </div>
+                            <div class="mb-3">
+                                <strong>Phone:</strong><br>
+                                <a href="tel:+1234567890">(123) 456-7890</a>
+                            </div>
+                            <div class="mb-3">
+                                <strong>Address:</strong><br>
+                                123 Community Street<br>
+                                Neighborhood City, NC 12345
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas fa-clock me-2"></i>Response Time
+                            </h5>
+                            <p>We typically respond to event submissions within 24-48 hours. For general inquiries, expect a response within 24 hours.</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fas fa-question-circle me-2"></i>FAQ
+                            </h5>
+                            <div class="accordion" id="faqAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                            How long does approval take?
+                                        </button>
+                                    </h2>
+                                    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            Most events are approved within 24-48 hours. We'll notify you via email once your event is live.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                            Is there a fee to submit events?
+                                        </button>
+                                    </h2>
+                                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            No, submitting events to EventHub Community is completely free. We believe in supporting community events.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                            Can I edit my event after submission?
+                                        </button>
+                                    </h2>
+                                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            Yes, you can contact us to make changes to your event details before it goes live or after approval.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Find Us</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1!2d-73.987!3d40.758!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2588f046ee661%3A0xa0b3281fcecc08c!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1703123456789!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terms Modal -->
+    <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="termsModalLabel">Terms of Service</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>Event Submission Terms</h6>
+                    <p>By submitting an event to EventHub Community, you agree to:</p>
+                    <ul>
+                        <li>Provide accurate and complete information about your event</li>
+                        <li>Ensure your event complies with local laws and regulations</li>
+                        <li>Respect the community guidelines and promote positive experiences</li>
+                        <li>Allow EventHub Community to feature your event on our platform</li>
+                    </ul>
+                    <h6>Content Guidelines</h6>
+                    <p>Events should be appropriate for all ages and promote community building. We reserve the right to reject events that:</p>
+                    <ul>
+                        <li>Contain inappropriate content or language</li>
+                        <li>Promote discrimination or harm</li>
+                        <li>Violate local laws or regulations</li>
+                        <li>Are commercial in nature without community benefit</li>
+                    </ul>
+                    <p>EventHub Community reserves the right to review, approve, or remove any submitted event at our discretion.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="successModalLabel">Event Submitted Successfully!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <i class="fas fa-check-circle fa-3x text-success mb-3"></i>
+                    <p>Thank you for submitting your event! We'll review it and get back to you within 24-48 hours.</p>
+                    <p>You'll receive a confirmation email shortly with your submission details.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-event" data-bs-dismiss="modal">Continue</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">EventHub Community</h5>
+                    <p>Building stronger communities through shared experiences and local events. Connect, discover, and engage with your neighbors.</p>
+                    <div class="mt-3">
+                        <a href="#" class="social-link" data-bs-toggle="tooltip" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" data-bs-toggle="tooltip" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" data-bs-toggle="tooltip" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" data-bs-toggle="tooltip" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6 class="mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="events.html" class="text-light text-decoration-none">Events</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6 class="mb-3">Event Types</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Community</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Arts & Culture</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Sports</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Education</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h6 class="mb-3">Stay Connected</h6>
+                    <p>Subscribe to our newsletter for the latest community events and updates.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Enter your email" aria-label="Email for newsletter">
+                        <button class="btn btn-event" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 EventHub Community. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
